@@ -1,0 +1,43 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment (CRITICAL)
+.env
+
+# Database
+*.db
+
+# Vector store
+faiss_store/
+
+# Data (VERY IMPORTANT - sensitive HR docs)
+RAG_Code/data/
+
+# Notebooks & checkpoints
+*.ipynb
+.ipynb_checkpoints/
+RAG_Code/notebook/
+RAG_Code/src/.ipynb_checkpoints/
+
+# Reports (do NOT upload)
+*.pdf
+*.docx
+
+# Swap / temp files
+*.swp
+*.bak
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Ngrok / archives
+*.tgz

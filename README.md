@@ -350,6 +350,6 @@ Azure Bot Service  ──HTTPS POST──►  ngrok tunnel
 
 ## Author
 
-**Het Gandhi** — [GitHub](https://github.com/Hetgandhi25) · [LinkedIn](https://www.linkedin.com/in/het-gandhi)
+**Het Gandhi** — [GitHub](https://github.com/Hetgandhi25) · [LinkedIn](https://www.linkedin.com/in/het-gandhi-141462255/)
 
 Organization: Ishan Technologies · April 2025

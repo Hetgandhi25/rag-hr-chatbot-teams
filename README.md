@@ -1,6 +1,6 @@
 # RAG-Based HR Policy Chatbot — Microsoft Teams
 
-A production-ready **Retrieval-Augmented Generation (RAG)** chatbot integrated with **Microsoft Teams**, built for Ishan Technologies. Employees can ask any HR policy question directly inside Teams and receive accurate, context-grounded answers — powered entirely by a local LLM with no external API costs.
+A production-ready **Retrieval-Augmented Generation (RAG)** chatbot integrated with **Microsoft Teams**, built for **Ishan Technologies**. Employees can query HR policies directly within Teams and receive accurate, context-grounded responses — powered by a locally deployed **Mistral Large Language Model via Ollama**, eliminating external API dependency and ensuring zero inference cost. Deployed on a **DGX-based GPU infrastructure (NVIDIA GB10 with CUDA support)**, the system delivers efficient, scalable, and low-latency performance, while combining semantic retrieval with generative AI to provide highly relevant answers, minimize hallucinations, and maintain enterprise-grade data privacy and reliability.
 
 ---
 
